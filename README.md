@@ -79,6 +79,7 @@ src="https://user-images.githubusercontent.com/74038190/212749447-bfb7e725-6987-
 ### 📫 Connect With Me
 - 💼 LinkedIn: https://www.linkedin.com/in/vishant-sharma01
 - 📧 Gmail: vishantpandit90@gmail.com
+- 🔰Instagram:https://www.instagram.com/vishant_pandit_01
 
 
 ⭐ Thanks for visiting my profile. Feel free to explore my repositories!
